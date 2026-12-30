@@ -3,7 +3,7 @@ GEM
   specs:
     addressable (2.9.1)
       public_suffix (>= 2.0.2, < 8.0)
-    csv (3.3.7)
+    csv (3.4.0)
     dotenv (3.2.0)
     faraday (2.14.3)
       faraday-net_http (>= 2.0, < 3.5)
@@ -78,7 +78,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
-  csv (~> 3.3)
+  csv (~> 3.4)
   licensed (~> 5.1)
 
 BUNDLED WITH
